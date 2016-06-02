@@ -3,7 +3,7 @@ A collection of useful scripts and prefabs for building SteamVR titles in Unity 
 **This Toolkit requires the [SteamVR Plugin](https://www.assetstore.unity3d.com/en/#!/content/32647)
 from the Unity Asset Store to be imported into your Unity project.**
 
-## Summary
+### Summary
 
 This toolkit provides many common VR functionality within Unity3d such
 as (but not limited to):
@@ -22,7 +22,7 @@ to contain confusing to use or broken code and I decided to build a
 collection of scripts/assets that I would find useful when building for
 VR within Unity3d.
 
-## What's In The Box
+### What's In The Box
 
 This toolkit project is split into two main sections:
 
