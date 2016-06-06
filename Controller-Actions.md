@@ -1,3 +1,5 @@
+`[VRTK_ControllerActions]`
+
 The Controller Actions script provides helper methods to deal with
 common controller actions. The following public methods are available:
 
