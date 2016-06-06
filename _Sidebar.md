@@ -5,16 +5,16 @@
   * [FramesPerSecondCanvas](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Prefabs%5CFramesPerSecondCanvas)
 * Scripts
   * Controllers
-    * Controller Actions
-    * Controller Events
+    * [https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Controller-Actions](Controller Actions)
+    * [Controller Events](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Controller-Events)
   * Pointers
-    * World Pointer
-    * Simple Pointer
-    * Bezier Pointer
+    * [World Pointer](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/World-Pointer)
+    * [Simple Pointer](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Simple-Pointer)
+    * [Bezier Curve Pointer](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Bezier-Curve-Pointer)
   * Movement
-    * Basic Teleport
-    * Height Adjust Teleport
-    * Touchpad Walking
-    * Headset Collision Fade
-  * Interactions
+    * [Basic Teleport](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Basic-Teleport)
+    * [Height Adjust Teleport](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Height-Adjust-Teleport)
+    * [Headset Collision Fade](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Headset-Collision-Fade)
+    * [Player Presence](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Player-Presence)
+    * [Touchpad Walking](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Touchpad-Walking)
 * Examples
