@@ -1,5 +1,6 @@
 * [Home](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki)
 * [Quick Start](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Quick-Start)
+* [FAQ/Troubleshooting](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/FAQ-Troubleshooting)
 * Prefabs
   * [CameraRig](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Prefabs%5CCameraRig)
   * [FramesPerSecondCanvas](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Prefabs%5CFramesPerSecondCanvas)
