@@ -22,4 +22,5 @@
     * [Touching Objects](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Touching-Interactable-Objects)
     * [Grabbing Objects](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Grabbing-Interactable-Objects)
     * [Using Objects](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Using-Interactable-Objects)
+    * [Auto Grabbing Objects](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Auto-Grabbing-Interactable-Objects)
 * Examples
