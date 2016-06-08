@@ -6,7 +6,7 @@
   * [FramesPerSecondCanvas](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Prefabs%5CFramesPerSecondCanvas)
 * __Scripts__
   * __Controllers__
-    * [https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Controller-Actions](Controller Actions)
+    * [Controller Actions](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Controller-Actions)
     * [Controller Events](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/Controller-Events)
   * __Pointers__
     * [World Pointer](https://github.com/thestonefox/SteamVR_Unity_Toolkit/wiki/World-Pointer)
