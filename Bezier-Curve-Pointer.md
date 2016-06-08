@@ -20,6 +20,11 @@ the beam.
 
 The following script parameters are available:
 
+  * **Enable Teleport:** If this is checked then the teleport flag is
+  set to true in the Destination Set event so teleport scripts will
+  know whether to action the new destination. This allows controller
+  beams to be enabled on a controller but never trigger a teleport
+  (if this option is unchecked).
   * **Pointer Hit Color:** The colour of the beam when it is colliding
   with a valid target. It can be set to a different colour for each
   controller.
@@ -37,17 +42,12 @@ The following script parameters are available:
   pointer colour will change to the `Pointer Miss Color` and the
   `WorldPointerDestinationSet` event will not be triggered, which will
   prevent teleporting into areas where the play area will collide.
-  * **Enable Teleport:** If this is checked then the teleport flag is
-  set to true in the Destination Set event so teleport scripts will
-  know whether to action the new destination. This allows controller
-  beams to be enabled on a controller but never trigger a teleport
-  (if this option is unchecked).
   * **Beam Always On:** If this is checked the the pointer beam is
   always visible but the Destination Set event is still only emitted
   when the assigned button is pressed.
-  * **Activate Delay:** The time in seconds (based on a 60 frame per
-  second update tick) to delay the pointer beam being able to be
-  active again. Useful for preventing constant beams for teleporting.
+  * **Activate Delay:** The time in seconds to delay the pointer beam
+  being able to be active again. Useful for preventing constant
+  teleportation.
   * **Pointer Length:** The length of the projected forward pointer
   beam, this is basically the distance able to point from the
   controller potiion.
