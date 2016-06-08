@@ -14,6 +14,13 @@ The following script parameters are available:
 
 ######Grab Interactions
   * **Is Grabbable:** Determines if the object can be grabbed
+  * **Is Droppable:** Determines if the object can be dropped by the
+  controller grab button being used. If this is unchecked then it's
+  not possible to drop the item once it's picked up using the
+  controller button. It is still possible for the item to be dropped
+  if the Grab Attach Mechanic is a joint and too much force is applied
+  to the object and the joint is broken. To prevent this it's better
+  to use the Child Of Controller mechanic.
   * **Hold Button To Grab:** If this is checked then the grab button
   on the controller needs to be continually held down to keep grabbing.
   If this is unchecked the grab button toggles the grab action with
@@ -81,6 +88,11 @@ The following script parameters are available:
   when using a Spring Joint grab mechanic. A higher number here will
   reduce the oscillation effect when moving jointed Interactable
   Objects.
+  * **Throw Multiplier:** An amount to multiply the velocity of the
+  given object when it is thrown. This can also be used in
+  conjunction with the Interact Grab Throw Multiplier to have
+  certain objects be thrown even further than normal (or thrown
+  a shorter distance if a number below 1 is entered).
 
 ######Use Interactions
   * **Is Usable:** Determines if the object can be used
